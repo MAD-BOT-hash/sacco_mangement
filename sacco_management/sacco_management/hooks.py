@@ -63,8 +63,10 @@ doctype_js = {
 # ------------
 
 # before_install = "sacco_management.install.before_install"
-# after_install = "sacco_management.install.after_install"
-after_install = "sacco_management.sacco.setup.install.after_install"
+# after_install is commented out because DocTypes need to be migrated first
+# Run: bench --site your-site migrate
+# Then: bench --site your-site execute sacco_management.sacco.setup.install.setup_sacco_data
+# after_install = "sacco_management.sacco.setup.install.after_install"
 
 # Uninstallation
 # ------------
